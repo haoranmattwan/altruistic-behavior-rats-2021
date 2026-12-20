@@ -1,54 +1,52 @@
-# Python
-__pycache__/
-*.pyc
-.ipynb_checkpoints/
-.venv/
-env/
+# Only the research materials listed below are shared.
+*
+!/.gitignore
+!/CITATION.cff
+!/LICENSE
+!/README.md
+!/renv.lock
 
-# R
-.Rhistory
-.RData
-.Rproj.user/
-renv/library/
-renv/staging/
+!/Analysis/
+!/Analysis/Analysis.R
 
-# Data are distributed through OSF, not GitHub
-Analysis/Raw_data.csv
+!/Analysis/stan/
+!/Analysis/stan/intake_multilevel_model.stan
+!/Analysis/stan/pair_multilevel_model.stan
+!/Analysis/stan/resp_rate_multilevel_model.stan
 
-# CmdStan build products
-*.o
-*.d
-Analysis/choice_model
-Analysis/intake_multilevel_model
-Analysis/pair_multilevel_model
-Analysis/pellet_model
-Analysis/rate_model
-Analysis/resp_rate_multilevel_model
-Analysis/stan_models/choice_model
+!/Figures/
+!/Figures/Figure-01-Apparatus.afdesign
+!/Figures/Figure-01-Apparatus.pdf
+!/Figures/Figure-02-Phase1-Choice.pdf
+!/Figures/Figure-02-Phase1-Choice.tex
+!/Figures/Figure-02-Phase1-Choice.tikz
+!/Figures/Figure-03-Phase1-Resp-Rates.pdf
+!/Figures/Figure-03-Phase1-Resp-Rates.tex
+!/Figures/Figure-03-Phase1-Resp-Rates.tikz
+!/Figures/Figure-04-Phase1-Pellet-Rates.pdf
+!/Figures/Figure-04-Phase1-Pellet-Rates.tex
+!/Figures/Figure-04-Phase1-Pellet-Rates.tikz
+!/Figures/Figure-05-Phase2-Choice.pdf
+!/Figures/Figure-05-Phase2-Choice.tex
+!/Figures/Figure-05-Phase2-Choice.tikz
+!/Figures/Figure-06-Phase2-Resp-Rates.pdf
+!/Figures/Figure-06-Phase2-Resp-Rates.tex
+!/Figures/Figure-06-Phase2-Resp-Rates.tikz
+!/Figures/Figure-07-Phase2-Pellet-Rates.pdf
+!/Figures/Figure-07-Phase2-Pellet-Rates.tex
+!/Figures/Figure-07-Phase2-Pellet-Rates.tikz
 
-# Generated analysis output and caches
-Analysis/Analysis_R.html
-Analysis/Analysis_py.html
-Analysis/Analysis_py_files/
-Analysis/Analysis_R_cache/
-Analysis/analysis_cache/
-README.html
-README_files/
-**/.quarto/
-**/*.quarto_ipynb
-tmp/
+!/Presentation/
 
-# OS and editor files
-.DS_Store
-._*
-.vscode/
+!/Presentation/ABAI 2019/
+!/Presentation/ABAI 2019/ABAI 2019 abstract.docx
+!/Presentation/ABAI 2019/Wan abstract ABAI 2019.docx
+!/Presentation/ABAI 2019/poster.jpg
+!/Presentation/ABAI 2019/poster.pptx
 
-# Other
-/Data Analysis/
-/Final Versions/
-/Manuscript Versions/
-/Memory/
-/Opportunity Grant/
-/Previous/
-/Reference PDFs/
-/Wan_et_al-2021-Frontiers_in_Psychology.pdf
+!/Presentation/Nevada ABA 2018/
+!/Presentation/Nevada ABA 2018/Nevada ABA 2018.pdf
+
+!/Video/
+!/Video/Video-01-Food-Choice.mp4
+!/Video/Video-02-Social-Release.mp4
